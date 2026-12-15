@@ -1,10 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Serif_Display, Manrope } from "next/font/google";
+import { Space_Grotesk, Manrope, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 
-const display = DM_Serif_Display({
+const display = Space_Grotesk({
   variable: "--font-display",
-  weight: "400",
   subsets: ["latin"],
 });
 
@@ -13,15 +12,22 @@ const body = Manrope({
   subsets: ["latin"],
 });
 
+const serif = Instrument_Serif({
+  variable: "--font-serif",
+  weight: "400",
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://d-richard-next.vercel.app"),
-  title: "D. Richard | Senior Marketing Manager | Even Hospital Bengaluru",
+  title: "D. Richard — Senior Marketing Manager | Even Hospital",
   description:
-    "D. Richard, Senior Marketing Manager associated with Even Hospital. Connect for professional enquiries and find Even Hospital locations across Bengaluru.",
+    "D. Richard is a Senior Marketing Manager associated with Even Hospital, Bengaluru. Building brands. Shaping impact through healthcare marketing, brand strategy, and creative communication.",
   openGraph: {
-    title: "D. Richard | Senior Marketing Manager",
+    title: "D. Richard — Senior Marketing Manager",
     description:
-      "Strategic thinking. Creative execution. Stronger brand presence. Associated with Even Hospital, Bengaluru.",
+      "Building brands. Shaping impact. Strategic healthcare marketing across Bengaluru.",
     images: [{ url: "/images/d-richard.webp" }],
     type: "website",
   },
@@ -31,7 +37,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#102638",
+  themeColor: "#101417",
 };
 
 export default function RootLayout({
@@ -41,7 +47,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${display.variable} ${body.variable}`}>{children}</body>
+      <body className={`${display.variable} ${body.variable} ${serif.variable}`}>{children}</body>
     </html>
   );
 }
