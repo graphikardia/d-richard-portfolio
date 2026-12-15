@@ -18,6 +18,7 @@ export function SiteHeader() {
             className="brand-mark"
             priority
           />
+          <span className="brand-divider" aria-hidden="true" />
           <span className="brand-name">D. Richard</span>
         </a>
 

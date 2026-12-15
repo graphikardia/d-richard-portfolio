@@ -14,7 +14,7 @@ const body = Manrope({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://d-richard-portfolio.vercel.app"),
+  metadataBase: new URL("https://d-richard-next.vercel.app"),
   title: "D. Richard | Senior Marketing Manager | Even Hospital Bengaluru",
   description:
     "D. Richard, Senior Marketing Manager associated with Even Hospital. Connect for professional enquiries and find Even Hospital locations across Bengaluru.",
