@@ -85,7 +85,7 @@ export function HeroNetwork() {
           const dist = Math.sqrt(dx * dx + dy * dy);
           if (dist < LINK) {
             const alpha = (1 - dist / LINK) * 0.16;
-            ctx.strokeStyle = `rgba(139, 224, 193, ${alpha})`;
+            ctx.strokeStyle = `rgba(159, 217, 213, ${alpha})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);

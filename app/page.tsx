@@ -8,18 +8,28 @@ import { HeroNetwork } from "./components/HeroNetwork";
 const focusItems = [
   {
     num: "01",
-    title: "Brand strategy",
-    text: "Defining a clear direction that keeps the brand message focused, consistent, and meaningful.",
+    title: "Marketing planning",
+    text: "Annual and quarterly roadmaps aligned with department revenue targets, with budgets across digital, offline, and events.",
   },
   {
     num: "02",
-    title: "Creative direction",
-    text: "Shaping communication that feels confident, polished, and true to the brand.",
+    title: "Team and agencies",
+    text: "Mentoring marketing executives and field teams, while managing PR, digital, media, and healthcare influencer partners.",
   },
   {
     num: "03",
-    title: "Marketing communication",
-    text: "Delivering messages that connect with people and represent the organisation with care.",
+    title: "Corporate partnerships",
+    text: "Corporate tie-ups for wellness programs, executive health checkups, and telemedicine, with support for TPA and insurance empanelment.",
+  },
+  {
+    num: "04",
+    title: "Doctor referral networks",
+    text: "Outreach to GPs, nursing homes, and diagnostic centres, supported by CME seminars and doctor meetups.",
+  },
+  {
+    num: "05",
+    title: "Patient acquisition",
+    text: "Lead follow-up with front office and call centre teams, plus community health camps across Bengaluru.",
   },
 ];
 
@@ -54,9 +64,9 @@ export default function Home() {
 
               <Reveal as="h1" className="hero-headline delay-1">
                 <span>Building</span>
-                <span>Brands.</span>
+                <span>brands.</span>
                 <span className="line-mint">Shaping</span>
-                <span>Impact.</span>
+                <span>impact.</span>
               </Reveal>
 
               <Reveal className="hero-meta-row delay-2">
@@ -65,7 +75,7 @@ export default function Home() {
                   <p className="role">Senior Marketing Manager</p>
                 </div>
                 <p className="hero-intro">
-                  A strategic approach to creative thinking, brand communication and <em>meaningful experiences.</em>
+                  Healthcare marketing across planning, partnerships, and <em>patient outreach</em> in Bengaluru.
                 </p>
               </Reveal>
             </div>
@@ -101,14 +111,16 @@ export default function Home() {
           <div className="marquee-track">
             {Array.from({ length: 10 }).map((_, i) => (
               <span key={i} style={{ display: "contents" }}>
-                <span>Brand Strategy</span>
-                <span className="star">✦</span>
-                <span>Creative Direction</span>
-                <span className="star">✦</span>
-                <span>Marketing Communication</span>
-                <span className="star">✦</span>
-                <span>Even Hospital</span>
-                <span className="star">✦</span>
+                <span>Marketing Planning</span>
+                <span className="star">•</span>
+                <span>Corporate Partnerships</span>
+                <span className="star">•</span>
+                <span>Doctor Referrals</span>
+                <span className="star">•</span>
+                <span>Patient Outreach</span>
+                <span className="star">•</span>
+                <span>Even Hospital, Bengaluru</span>
+                <span className="star">•</span>
               </span>
             ))}
           </div>
@@ -119,18 +131,18 @@ export default function Home() {
             <div>
               <Reveal as="p" className="section-index">01 / About</Reveal>
               <Reveal as="h2" className="about-statement" id="about-title">
-                Creativity is the connection between <span className="serif-italic">ideas and impact.</span>
+                Clear plans. Strong partnerships. <span className="serif-italic">Better reach.</span>
               </Reveal>
             </div>
             <div className="about-right">
               <Reveal as="p" className="about-lead delay-1">
-                <strong>D. Richard</strong> is a Senior Marketing Manager associated with Even Hospital, with a professional focus on healthcare branding, marketing communication and creative execution.
+                <strong>D. Richard</strong> is a Senior Marketing Manager at Even Hospital, Bengaluru. He leads marketing planning, team coordination, and partnerships that support hospital growth.
               </Reveal>
               <Reveal as="p" className="about-body delay-2">
-                His approach combines strategic thinking with clear, considered communication&mdash;building a brand presence that feels trusted, confident, and human.
+                His work covers annual marketing roadmaps, corporate tie-ups, doctor referral networks, and lead follow-up with front office and call centre teams. He also oversees community health camps across Bengaluru.
               </Reveal>
               <Reveal className="about-signature delay-2">
-                <span className="about-sig-mark" aria-hidden="true">Dr.</span>
+                <span className="about-sig-mark" aria-hidden="true">Mr.</span>
                 <div className="about-sig-meta">
                   <strong>D. Richard</strong>
                   <span>Senior Marketing Manager &middot; Even Hospital, Bengaluru</span>
@@ -150,7 +162,7 @@ export default function Home() {
                 </Reveal>
               </div>
               <Reveal as="p" className="focus-lead delay-1">
-                A professional focus on the disciplines that shape how a healthcare brand is seen, understood, and remembered.
+                The areas he manages across hospital marketing and patient outreach.
               </Reveal>
             </div>
           </div>
@@ -182,7 +194,7 @@ export default function Home() {
                 Have an idea?<br /><span className="mint">Let&apos;s make it matter.</span>
               </Reveal>
               <Reveal as="p" className="contact-lead delay-1">
-                For professional enquiries and collaboration.
+                For professional enquiries and partnerships.
               </Reveal>
               <Reveal className="contact-person delay-2">
                 <p className="name">D. Richard</p>
