@@ -15,9 +15,7 @@ type Location = {
   alt: string;
   map: string;
   specialities: string;
-  beds: string;
-  rooms: string;
-  doctors: string;
+  services: string;
 };
 
 const locations: Location[] = [
@@ -30,10 +28,10 @@ const locations: Location[] = [
     image: "/images/hbr.webp",
     alt: "Altius Hospital, HBR Layout building exterior in Bengaluru",
     map: "https://maps.app.goo.gl/5NKYfcoft6kKTRTN8?g_st=ac",
-    specialities: "Cardiology, gynaecology, orthopaedics, neurology",
-    beds: "Details on request",
-    rooms: "Details on request",
-    doctors: "Dr B Ramesh, Dr Priya SP Patil, Dr Darshana Reddy",
+    specialities:
+      "Cardiology, gynaecology, orthopaedics, neurology and other multi-speciality departments (per Altius listing)",
+    services:
+      "3D laparoscopic surgeries, advanced gynaecology/endometriosis care, fertility/IVF treatment, maternity packages, 24x7 emergency and cardiac care with cath lab (per Altius website)",
   },
   {
     id: "indiranagar",
@@ -44,10 +42,10 @@ const locations: Location[] = [
     image: "/images/indranagar.webp",
     alt: "Even Hospital Indiranagar building exterior in Bengaluru",
     map: "https://maps.app.goo.gl/iA26nfw7YvaNmwBW6?g_st=ac",
-    specialities: "Dermatology, general surgery, pulmonology",
-    beds: "Details on request",
-    rooms: "Details on request",
-    doctors: "Dr Sharil P Hegde, Dr Nishita Das, Dr Prashanth Nagaraj",
+    specialities:
+      "Dermatology, general surgery, pulmonology, internal medicine, paediatrics, ENT, orthopaedics, gastroenterology, neurology, urology, nephrology and psychiatry (Even network specialities)",
+    services:
+      "Doctor consultations, diagnostics/lab support, pharmacy, physiotherapy and planned procedures. Confirm branch-specific services on enquiry.",
   },
   {
     id: "rc-road",
@@ -58,10 +56,10 @@ const locations: Location[] = [
     image: "/images/rc-road.webp",
     alt: "Even Hospital Race Course Road building exterior in Bengaluru",
     map: "https://maps.app.goo.gl/qUu6JCni7am34Lpe8",
-    specialities: "General surgery, orthopaedics, ENT, cardiology",
-    beds: "60 sanctioned beds",
-    rooms: "Details on request",
-    doctors: "Dr Sarat Chandra Dash, Dr Animesh Banerjee, Dr Manisha Ajay Khursale",
+    specialities:
+      "Internal medicine, OB-GYN, paediatrics, orthopaedics, ENT, general & laparoscopic surgery, neurology/neurosurgery, gastroenterology (medical/surgical), urology, pulmonology, dermatology, nephrology, cardiology (non-interventional), plastic surgery, vascular surgery, oncology and rheumatology",
+    services:
+      "24/7 emergency & trauma, 24/7 pharmacy, ICU, Level 2 NICU, 24/7 lab, 24/7 radiology (CT, X-ray, ultrasound, C-arm in OT), modular OTs, physiotherapy and CSSD (per EHRC scope of services)",
   },
 ];
 
@@ -116,16 +114,8 @@ export function Locations() {
                     <dd>{loc.specialities}</dd>
                   </div>
                   <div>
-                    <dt>No of beds</dt>
-                    <dd>{loc.beds}</dd>
-                  </div>
-                  <div>
-                    <dt>Rooms</dt>
-                    <dd>{loc.rooms}</dd>
-                  </div>
-                  <div>
-                    <dt>Top 3 doctors</dt>
-                    <dd>{loc.doctors}</dd>
+                    <dt>Key services</dt>
+                    <dd>{loc.services}</dd>
                   </div>
                 </dl>
 

@@ -208,6 +208,16 @@ export default function Home() {
         </section>
       </main>
 
+      <a
+        className="whatsapp-float"
+        href="https://wa.me/918892597571?text=Hi%20Mr.%20Richard%2C%20I%20would%20like%20to%20start%20a%20discussion."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact on WhatsApp"
+      >
+        <span className="whatsapp-float-dot" aria-hidden="true" />
+        <span>Contact me / Let&apos;s discuss</span>
+      </a>
       <footer className="footer">
         <div className="wrap footer-inner">
           <p className="footer-left"><strong>D. Richard</strong> &nbsp;/&nbsp; Senior Marketing Manager &nbsp;/&nbsp; Even Hospital, Bengaluru</p>

@@ -14,6 +14,8 @@ type Location = {
   image: string;
   alt: string;
   map: string;
+  specialities: string;
+  services: string;
 };
 
 const locations: Location[] = [
@@ -26,6 +28,10 @@ const locations: Location[] = [
     image: "/images/hbr.webp",
     alt: "Altius Hospital, HBR Layout building exterior in Bengaluru",
     map: "https://maps.app.goo.gl/5NKYfcoft6kKTRTN8?g_st=ac",
+    specialities:
+      "Cardiology, gynaecology, orthopaedics, neurology and other multi-speciality departments (per Altius listing)",
+    services:
+      "3D laparoscopic surgeries, advanced gynaecology/endometriosis care, fertility/IVF treatment, maternity packages, 24x7 emergency and cardiac care with cath lab (per Altius website)",
   },
   {
     id: "indiranagar",
@@ -36,6 +42,10 @@ const locations: Location[] = [
     image: "/images/indranagar.webp",
     alt: "Even Hospital Indiranagar building exterior in Bengaluru",
     map: "https://maps.app.goo.gl/iA26nfw7YvaNmwBW6?g_st=ac",
+    specialities:
+      "Dermatology, general surgery, pulmonology, internal medicine, paediatrics, ENT, orthopaedics, gastroenterology, neurology, urology, nephrology and psychiatry (Even network specialities)",
+    services:
+      "Doctor consultations, diagnostics/lab support, pharmacy, physiotherapy and planned procedures. Confirm branch-specific services on enquiry.",
   },
   {
     id: "rc-road",
@@ -46,6 +56,10 @@ const locations: Location[] = [
     image: "/images/rc-road.webp",
     alt: "Even Hospital Race Course Road building exterior in Bengaluru",
     map: "https://maps.app.goo.gl/qUu6JCni7am34Lpe8",
+    specialities:
+      "Internal medicine, OB-GYN, paediatrics, orthopaedics, ENT, general & laparoscopic surgery, neurology/neurosurgery, gastroenterology (medical/surgical), urology, pulmonology, dermatology, nephrology, cardiology (non-interventional), plastic surgery, vascular surgery, oncology and rheumatology",
+    services:
+      "24/7 emergency & trauma, 24/7 pharmacy, ICU, Level 2 NICU, 24/7 lab, 24/7 radiology (CT, X-ray, ultrasound, C-arm in OT), modular OTs, physiotherapy and CSSD (per EHRC scope of services)",
   },
 ];
 
@@ -99,6 +113,8 @@ export function Locations() {
               <div>
                 <p className="loc-panel-name">{current.name}</p>
                 <p className="loc-panel-addr">{current.address}</p>
+                <p className="loc-panel-addr" style={{ marginTop: 10 }}><strong>Specialities:</strong> {current.specialities}</p>
+                <p className="loc-panel-addr" style={{ marginTop: 6 }}><strong>Key services:</strong> {current.services}</p>
               </div>
               <a className="loc-map-btn" href={current.map} target="_blank" rel="noopener noreferrer">
                 <span>Open in Maps</span>
