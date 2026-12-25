@@ -22,11 +22,11 @@ const locations: Location[] = [
   {
     id: "hbr",
     index: "01",
-    name: "Altius Hospital, HBR Layout",
+    name: "Even Hospital, HBR Layout",
     sub: "",
     address: "511, Outer Ring Road, 5th Block, HBR Layout, Bengaluru – 560043",
     image: "/images/hbr.webp",
-    alt: "Altius Hospital, HBR Layout building exterior in Bengaluru",
+    alt: "Even Hospital, HBR Layout building exterior in Bengaluru",
     map: "https://maps.app.goo.gl/5NKYfcoft6kKTRTN8?g_st=ac",
     specialities:
       "Cardiology, gynaecology, orthopaedics, neurology and other multi-speciality departments (per Altius listing)",
