@@ -23,7 +23,6 @@ const locations: Location[] = [
     id: "hbr",
     index: "01",
     name: "Altius Hospital, HBR Layout",
-    sub: "Acquired by Even",
     address: "511, Outer Ring Road, 5th Block, HBR Layout, Bengaluru – 560043",
     image: "/images/hbr.webp",
     alt: "Altius Hospital, HBR Layout building exterior in Bengaluru",
