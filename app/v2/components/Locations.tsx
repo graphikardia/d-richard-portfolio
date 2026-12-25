@@ -22,7 +22,7 @@ const locations: Location[] = [
   {
     id: "hbr",
     index: "01",
-    name: "Even Hospital, HBR Layout",
+    name: "Even Hospital",
     sub: "HBR Layout",
     address: "511, Outer Ring Road, 5th Block, HBR Layout, Bengaluru – 560043",
     image: "/images/hbr.webp",
@@ -36,7 +36,7 @@ const locations: Location[] = [
   {
     id: "indiranagar",
     index: "02",
-    name: "Even Hospital, Indiranagar",
+    name: "Even Hospital",
     sub: "Indiranagar",
     address: "1st Cross, 100 Feet Road, 19th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru – 560008",
     image: "/images/indranagar.webp",
@@ -50,7 +50,7 @@ const locations: Location[] = [
   {
     id: "rc-road",
     index: "03",
-    name: "Even Hospital, Race Course Road",
+    name: "Even Hospital",
     sub: "Race Course Road",
     address: "No. 28, D. Devaraj Urs Road, Race Course Road, Madhava Nagar, Bengaluru – 560001",
     image: "/images/rc-road.webp",
