@@ -23,7 +23,7 @@ const locations: Location[] = [
     id: "hbr",
     index: "01",
     name: "Altius Hospital, HBR Layout",
-    sub: "Acquired by Even",
+    sub: "",
     address: "511, Outer Ring Road, 5th Block, HBR Layout, Bengaluru – 560043",
     image: "/images/hbr.webp",
     alt: "Altius Hospital, HBR Layout building exterior in Bengaluru",
@@ -97,7 +97,7 @@ export function Locations() {
                 <span className="loc-tab-num">{loc.index}</span>
                 <span>
                   <h3>{loc.name}</h3>
-                  <p className="loc-tab-sub">{loc.sub}</p>
+                  {loc.sub && <p className="loc-tab-sub">{loc.sub}</p>}
                   <p className="loc-tab-addr">{loc.address}</p>
                 </span>
               </button>
