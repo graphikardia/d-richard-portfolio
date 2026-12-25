@@ -29,9 +29,9 @@ const locations: Location[] = [
     alt: "Even Hospital, HBR Layout building exterior in Bengaluru",
     map: "https://maps.app.goo.gl/5NKYfcoft6kKTRTN8?g_st=ac",
     specialities:
-      "Cardiology, gynaecology, orthopaedics, neurology and other multi-speciality departments (per Altius listing)",
+      "Cardiology, gynaecology, orthopaedics, neurology and other multi-speciality departments",
     services:
-      "3D laparoscopic surgeries, advanced gynaecology/endometriosis care, fertility/IVF treatment, maternity packages, 24x7 emergency and cardiac care with cath lab (per Altius website)",
+      "3D laparoscopic surgeries, advanced gynaecology/endometriosis care, fertility/IVF treatment, maternity packages, 24x7 emergency and cardiac care with cath lab",
   },
   {
     id: "indiranagar",
